@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Smart Agriculture System</string>
+    <string name="temperature">Temperature</string>
+    <string name="humidity">Humidity</string>
+    <string name="moisture">Moisture</string>
+    <string name="_40">40 %</string>
+    <string name="_40_c">40 °C</string>
+    <string name="_10">10</string>
+    <string name="_mgPerKg">10 mg/kg</string>
+    <string name="last_update_time">Last update time : %s</string>
+    <string name="ph">pH</string>
+    <string name="nitrogen">Nitrogen</string>
+    <string name="potassium">Potassium</string>
+    <string name="phosphorous">Phosphorous</string>
+    <string name="location">Location</string>
+    <string name="light">Light</string>
+    <string name="off">OFF</string>
+</resources>
